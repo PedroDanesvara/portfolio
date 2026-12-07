@@ -29,8 +29,9 @@ const robotoFlex = Roboto_Flex({
 });
 
 export const metadata: Metadata = {
-    title: 'Portfolio - Pedro Santos',
-    description: 'Portfolio pessoal de Pedro Santos',
+    title: 'Pedro Santos — Software Engineer | Python, React, AWS, TypeScript & Django | Payment Platforms',
+    description:
+        'Software Engineer in Marabá, Brazil (UTC-3), available for remote roles. Python, Django, React, TypeScript, and AWS, with experience on payment platforms and telecom enterprise software.',
 };
 
 export default function RootLayout({

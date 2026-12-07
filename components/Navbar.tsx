@@ -9,6 +9,7 @@ const COLORS = [
     'bg-yellow-500 text-black',
     'bg-blue-500 text-white',
     'bg-teal-500 text-black',
+    'bg-orange-500 text-black',
     'bg-indigo-500 text-white',
 ];
 
@@ -18,15 +19,19 @@ const MENU_LINKS = [
         url: '/',
     },
     {
-        name: 'Sobre mim',
+        name: 'About Me',
         url: '/#about-me',
     },
     {
-        name: 'Experiência',
+        name: 'Experience',
         url: '/#my-experience',
     },
     {
-        name: 'Projetos',
+        name: 'Education',
+        url: '/#education',
+    },
+    {
+        name: 'Projects',
         url: '/#selected-projects',
     },
 ];
@@ -147,7 +152,7 @@ const Navbar = () => {
                 </div>
 
                 <div className="w-full max-w-[300px] mx-8 sm:mx-auto">
-                    <p className="text-muted-foreground mb-4">ENTRE EM CONTATO</p>
+                    <p className="text-muted-foreground mb-4">GET IN TOUCH</p>
                     <a href={`mailto:${GENERAL_INFO.email}`}>
                         {GENERAL_INFO.email}
                     </a>

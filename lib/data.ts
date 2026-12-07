@@ -1,154 +1,77 @@
-import { IProject } from '@/types';
+import {
+    ICertification,
+    IEducation,
+    IExperience,
+    IProject,
+    ISkill,
+} from '@/types';
 
 export const GENERAL_INFO = {
     email: 'danesvara2002@gmail.com',
 
-    emailSubject: "Vamos colaborar em um projeto",
-    emailBody: 'Olá Pedro, estou entrando em contato com você porque...',
+    emailSubject: "Let's collaborate on a project",
+    emailBody: 'Hi Pedro, I am reaching out to you because...',
 
-    upworkProfile: 'https://www.linkedin.com/in/pedro-henrique-d-m-santos/',
+    linkedin: 'https://www.linkedin.com/in/pedro-henrique-d-m-santos',
+    github: 'https://github.com/PedroDanesvara',
 };
 
 export const SOCIAL_LINKS = [
-    { name: 'github', url: 'https://github.com/PedroDanesvara' },
-    { name: 'linkedin', url: 'https://www.linkedin.com/in/pedro-henrique-d-m-santos/' },
+    { name: 'github', url: GENERAL_INFO.github },
+    { name: 'linkedin', url: GENERAL_INFO.linkedin },
 ];
 
-export const MY_STACK = {
-    frontend: [
-        {
-            name: 'Javascript',
-            icon: '/logo/js.png',
-        },
-        {
-            name: 'Typescript',
-            icon: '/logo/ts.png',
-        },
-        {
-            name: 'React',
-            icon: '/logo/react.png',
-        },
-        {
-            name: 'React Native',
-            icon: '/logo/react-native.png',
-        },
-        {
-            name: 'Next.js',
-            icon: '/logo/next.png',
-        },
-        {
-            name: 'Redux',
-            icon: '/logo/redux.png',
-        },
-        {
-            name: 'Tailwind CSS',
-            icon: '/logo/tailwind.png',
-        },
-        {
-            name: 'GSAP',
-            icon: '/logo/gsap.png',
-        },
-        {
-            name: 'Frammer Motion',
-            icon: '/logo/framer-motion.png',
-        },
-        {
-            name: 'SASS',
-            icon: '/logo/sass.png',
-        },
-        {
-            name: 'Bootstrap',
-            icon: '/logo/bootstrap.svg',
-        },
-        {
-            name: 'shadcn',
-            icon: '/logo/shadcn-ui.png',
-        },
-        {
-            name: 'Material UI',
-            icon: '/logo/material-ui.png',
-        },
-        {
-            name: 'Zod',
-            icon: '/logo/zod.png',
-        },
-    ],
+export const MY_STACK: Record<string, ISkill[]> = {
     backend: [
-        {
-            name: 'Django',
-            icon: '/logo/django.png',
-        },
-        {
-            name: 'Node.js',
-            icon: '/logo/node.png',
-        },
-        {
-            name: 'Nest.js',
-            icon: '/logo/nest.svg',
-        },
-        {
-            name: 'Express.js',
-            icon: '/logo/express.png',
-        },
+        { name: 'Python' },
+        { name: 'Django', icon: '/logo/django.png' },
+        { name: 'Django REST Framework' },
+        { name: '.NET/C#' },
+        { name: 'Node.js', icon: '/logo/node.png' },
+        { name: 'Express.js', icon: '/logo/express.png' },
+        { name: 'REST APIs' },
+        { name: 'Perl' },
+        { name: 'Java' },
+        { name: 'Microservices' },
     ],
-    database: [
-        {
-            name: 'MySQL',
-            icon: '/logo/mysql.svg',
-        },
-        {
-            name: 'PostgreSQL',
-            icon: '/logo/postgreSQL.png',
-        },
-        {
-            name: 'MongoDB',
-            icon: '/logo/mongodb.svg',
-        },
-        {
-            name: 'Prisma',
-            icon: '/logo/prisma.png',
-        },
+    frontend: [
+        { name: 'React', icon: '/logo/react.png' },
+        { name: 'Next.js', icon: '/logo/next.png' },
+        { name: 'TypeScript', icon: '/logo/ts.png' },
+        { name: 'JavaScript', icon: '/logo/js.png' },
+        { name: 'Angular' },
+        { name: 'Redux', icon: '/logo/redux.png' },
+        { name: 'Tailwind CSS', icon: '/logo/tailwind.png' },
     ],
-    Testes: [
-        {
-            name: 'Jest',
-            icon: '/logo/jest.png',
-        },
-        {
-            name: 'Cypress',
-            icon: '/logo/cypress.svg',
-        },
-        {
-            name: 'Unittest',
-            icon: '/logo/unittest.webp',
-        },
-        {
-            name: 'Pytest',
-            icon: '/logo/pytest.png',
-        },
+    mobile: [
+        { name: 'React Native', icon: '/logo/react-native.png' },
+        { name: 'Firebase' },
     ],
-    Ferramentas: [
-        {
-            name: 'Git',
-            icon: '/logo/git.png',
-        },
-        {
-            name: 'Docker',
-            icon: '/logo/docker.svg',
-        },
-        {
-            name: 'AWS',
-            icon: '/logo/aws.png',
-        },
-        {
-            name: 'Postman',
-            icon: '/logo/postman.webp',
-        },
-        {
-            name: 'Figma',
-            icon: '/logo/figma.png',
-        },
+    data: [
+        { name: 'PostgreSQL', icon: '/logo/postgreSQL.png' },
+        { name: 'MySQL', icon: '/logo/mysql.svg' },
+        { name: 'Oracle Database' },
+        { name: 'MongoDB', icon: '/logo/mongodb.svg' },
+        { name: 'SQL' },
     ],
+    'cloud & devops': [
+        { name: 'AWS (Lambda, EC2)', icon: '/logo/aws.png' },
+        { name: 'Azure' },
+        { name: 'Bicep/IaC' },
+        { name: 'Docker', icon: '/logo/docker.svg' },
+        { name: 'GitHub Actions', icon: '/logo/github.png' },
+        { name: 'CI/CD' },
+        { name: 'Linux' },
+        { name: 'Git', icon: '/logo/git.png' },
+    ],
+    testing: [
+        { name: 'Vitest' },
+        { name: 'Playwright' },
+        { name: 'xUnit' },
+        { name: 'unittest', icon: '/logo/unittest.webp' },
+        { name: 'Test automation' },
+    ],
+    domain: [{ name: 'Payment systems' }],
 };
 
 export const PROJECTS: IProject[] = [
@@ -156,43 +79,57 @@ export const PROJECTS: IProject[] = [
         title: 'Stelar Pay',
         slug: 'stelar-pay',
         techStack: [
-            'React',
-            'React Native',
-            'Django Rest Framework',
+            'Python',
             'Django',
-            'MySQL',
-            'Zod',
-            'Zustand',
-            'Cypress',
-            'Pytest',
-            'Redux',
-            'Tailwind CSS', 
-            'Api Integration',
-            'AWS',
-            'Docker',
-            'Git',
+            'C#',
+            '.NET',
+            'React',
+            'Next.js',
+            'React Native',
+            'Azure',
+            'Bicep',
+            'GitHub Actions',
+            'Playwright',
+            'xUnit',
+            'CI/CD',
+            'IaC',
         ],
         thumbnail: '/projects/images/stelar-pay-1.jpeg',
         longThumbnail: '/projects/images/stelar-pay-1.jpeg',
-        images: [
-            '/projects/images/stelar-pay-1.jpeg',
-        ],
-        liveUrl: 'https://app.stelarpaycheckout.com/',
+        images: ['/projects/images/stelar-pay-1.jpeg'],
+        liveUrl: 'https://app.stelarpayments.com/',
         year: 2025,
-        description: `Stelar Pay é uma plataforma de geração de checkout transparente com integração com Pix, Boleto e Cartão de Crédito.`,
-        role: `Atuei como Tech Lead, liderando a construção de uma plataforma de geração de checkout transparente e coordenando um equipe de desenvolvimento. <br><br>
-        Minhas responsabilidades incluíram:<br>
-
+        displayDate: '2025',
+        description: `Stelar Payments is a payment checkout platform. I worked hands-on across the full stack to build and evolve it, contributing to backend services, frontend applications, mobile development, automated testing, and cloud infrastructure.`,
+        role: `Software Engineer<br><br>
         <ul>
-            <li>Arquitetura e Stack Tecnológica: Desenhei a arquitetura do sistema e defini a stack de tecnologias, utilizando Django para o backend, React com Next.js para o frontend e React Native para o aplicativo mobile.</li>
-            <li>Desenvolvimento Full Stack: Participei ativamente do desenvolvimento nas frentes de frontend, backend e mobile, garantindo a integração e performance das aplicações.</li>
-            <li>Integração Contínua e Deploy (CI/CD): Implementei pipelines de CI/CD com testes automatizados utilizando UnitTest para testes unitários e Cypress para testes end-to-end (E2E), além de configurar deploys automáticos para ambientes de staging e produção.</li>
-            <li>Revisão de Código com IA: Estabeleci processos de code review assistidos por ferramentas de Inteligência Artificial, elevando a qualidade e consistência do código.</li>
-            <li>DevOps e Infraestrutura: Gerenciei servidores e recursos na plataforma Heroku, otimizando a infraestrutura em nuvem para ambientes de staging e produção.</li>
-            <li>Controle de Versão: Utilizei o GitHub para versionamento de código, facilitando a colaboração e o controle de mudanças.</li>
+            <li>Developed backend services using Python, Django, and .NET (C#), and built web applications with React and Next.js.</li>
+            <li>Developed and integrated mobile features using React Native.</li>
+            <li>Designed and implemented automated testing with Python unittest, xUnit, and Playwright.</li>
+            <li>Built CI/CD pipelines with GitHub Actions, automating testing and deployments to staging and production environments.</li>
+            <li>Managed Azure cloud resources and implemented Infrastructure as Code (IaC) using Bicep to provision and replicate environments.</li>
+            <li>Contributed to software architecture decisions and implemented AI-assisted development and documentation workflows.</li>
         </ul>
-        
         `,
+    },
+    {
+        title: 'ERP API',
+        slug: 'erp-api',
+        techStack: [
+            'Django',
+            'Django REST Framework',
+            'MySQL',
+            'SQL',
+            'Git',
+            'Docker',
+        ],
+        images: [],
+        sourceCode: 'https://github.com/PedroDanesvara/ERP_api',
+        year: 2024,
+        displayDate: 'Nov 2024',
+        contributors: ['Iago'],
+        description: `A REST API for enterprise resource planning (ERP) systems. It supports sign-up and login with JWT tokens, registering a company and its employees, defining roles, groups, and permissions per company, and assigning and managing tasks. Built with Django REST Framework on a MySQL database running in a Docker container, with every endpoint documented.`,
+        role: '',
     },
     // {
     //     title: 'AgileGo',
@@ -354,30 +291,222 @@ export const PROJECTS: IProject[] = [
     // },
 ];
 
-export const MY_EXPERIENCE = [
+export const MY_EXPERIENCE: IExperience[] = [
     {
-        title: 'Tech Lead',
+        company: 'CSG',
+        employmentType: 'Full-time',
+        location: 'Londrina, Paraná, Brazil',
+        workMode: 'Remote',
+        roles: [
+            {
+                title: 'Software Engineer',
+                duration: 'Sep 2025 – Nov 2026',
+                summary:
+                    'Worked on a team developing and modernizing enterprise software for the telecom industry, collaborating day to day with 4 other international teams.',
+                bullets: [
+                    'Migrated at least 3 backend modules from Perl to Python as part of the gradual modernization of legacy telecom applications, alongside moving frontend applications to Angular.',
+                    'Built the automated test suite for the Angular frontend with Vitest, covering all frontend tests, speeding up test runs, and adding them to the CI/CD pipeline so every change is checked automatically.',
+                    'Developed and integrated microservices using PostgreSQL, Oracle Database, AWS Lambda, and Amazon EC2.',
+                    'Helped introduce Spec-Driven Development (SDD), giving the team a written spec for each feature so requirements, API contracts, and test cases were agreed before implementation started.',
+                    'Built proofs of concept to assess whether proposed features were feasible, so the team could decide what to build before committing development time.',
+                ],
+                tech: [
+                    'Python',
+                    'Perl',
+                    'Angular',
+                    'PostgreSQL',
+                    'Oracle Database',
+                    'AWS Lambda',
+                    'Amazon EC2',
+                    'Vitest',
+                    'Microservices',
+                    'SDD',
+                ],
+            },
+        ],
+    },
+    {
         company: 'Stelar Pay',
-        duration: 'Jan 2025 - Present',
+        employmentType: 'Full-time',
+        location: 'Taubaté, São Paulo, Brazil',
+        workMode: 'Remote',
+        roles: [
+            {
+                title: 'Software Engineer',
+                duration: 'Jan 2025 – Sep 2025',
+                summary:
+                    'Worked hands-on across the full stack to build and evolve a payment platform, contributing to backend services, frontend applications, mobile development, automated testing, and cloud infrastructure.',
+                bullets: [
+                    'Developed backend services using Python, Django, and .NET (C#), and built web applications with React and Next.js.',
+                    'Developed and integrated mobile features using React Native.',
+                    'Designed and implemented automated testing with Python unittest, xUnit, and Playwright.',
+                    'Built CI/CD pipelines with GitHub Actions, automating testing and deployments to staging and production environments.',
+                    'Managed Azure cloud resources and implemented Infrastructure as Code (IaC) using Bicep to provision and replicate environments.',
+                    'Contributed to software architecture decisions and implemented AI-assisted development and documentation workflows.',
+                ],
+                tech: [
+                    'Python',
+                    'Django',
+                    'C#',
+                    '.NET',
+                    'React',
+                    'Next.js',
+                    'React Native',
+                    'Azure',
+                    'Bicep',
+                    'GitHub Actions',
+                    'Playwright',
+                    'xUnit',
+                    'CI/CD',
+                    'IaC',
+                ],
+                link: {
+                    label: 'Stelar Payments - Checkout Platform',
+                    url: 'https://app.stelarpayments.com/',
+                },
+            },
+        ],
     },
     {
-        title: 'Desenvolvedor Full Stack',
         company: 'MULTTI - Tecnologia e Integrações',
-        duration: 'Set 2024 - Present',
+        employmentType: 'Full-time',
+        location: 'Brazil',
+        workMode: 'Remote',
+        roles: [
+            {
+                title: 'Software Engineer',
+                duration: 'Sep 2024 – Sep 2025',
+                summary:
+                    'Developed and maintained web and mobile applications focused on payment processing, business management, and system integrations.',
+                bullets: [
+                    'Developed custom applications for in-store payment terminals.',
+                    'Improved React Native applications, addressing usability issues and refining the user experience.',
+                    'Modernized mobile push notification functionality using Firebase Cloud Messaging.',
+                    'Enhanced a web-based management platform using React and Node.js, implementing features for order management, customer registration, filtering, and data visualization.',
+                ],
+                tech: [
+                    'React',
+                    'React Native',
+                    'Node.js',
+                    'Firebase Cloud Messaging',
+                    'Payment Integrations',
+                ],
+            },
+        ],
     },
     {
-        title: 'Desenvolvedor Full Stack',
-        company: 'Sintática AI',
-        duration: 'Jul 2023 - Mar 2025',
+        company: 'Sintatica',
+        location: 'Brazil',
+        workMode: 'Remote',
+        roles: [
+            {
+                title: 'Software Engineer',
+                duration: 'Jul 2023 – Mar 2025',
+                summary:
+                    'Developed and improved web applications, backend services, cloud infrastructure, and user-facing features for a technology startup focused on digital writing automation.',
+                bullets: [
+                    "Migrated the platform's entire infrastructure from Heroku to AWS, reducing cloud computing costs by 46%.",
+                    'Improved the user registration flow, reducing user drop-off during onboarding by 50%.',
+                    'Refactored legacy code and developed a REST API following SOLID principles and Clean Code practices.',
+                    'Built an analytics dashboard to track user activity and provide insights into platform usage.',
+                    'Automated marketing workflows through integrations with Mailchimp, SendGrid, Zapier, and Pipefy.',
+                    "Developed and optimized the company's website using WordPress, generating over 10,000 impressions in one month and achieving a PageSpeed Insights SEO score of 100.",
+                ],
+                tech: [
+                    'Python',
+                    'Django',
+                    'REST APIs',
+                    'AWS',
+                    'WordPress',
+                    'SOLID',
+                    'Clean Code',
+                    'Third-Party Integrations',
+                ],
+            },
+        ],
     },
     {
-        title: 'Diretor Presidente',
-        company: 'Bits Jr',
-        duration: 'Fev 2023 - Fev 2024',
-    },
-    {
-        title: 'Vice-presidente e Diretor de Gente Gestão e Estratégia',
-        company: 'Bits Jr',
-        duration: 'Ago 2022 - Fev 2023',
+        company: 'Bits Jr. Soluções em TI',
+        employmentType: 'Part-time',
+        location: 'Marabá, Pará, Brazil',
+        workMode: 'On-site',
+        roles: [
+            {
+                title: 'President',
+                duration: 'Feb 2023 – Feb 2024',
+                summary:
+                    'Contributed to the development of web applications and digital solutions for academic and business projects.',
+                bullets: [
+                    'Built a web platform for the COAMA conference, supporting over 500 registrations and the issuance of more than 300 digital certificates.',
+                    "Developed and optimized the organization's website using WordPress, achieving a PageSpeed Insights SEO score of 96.",
+                    'Collaborated with project teams on the delivery of web-based solutions and internal process improvements.',
+                ],
+                tech: [
+                    'PostgreSQL',
+                    'Django',
+                    'Linux',
+                    'Tailwind CSS',
+                    'WordPress',
+                    'SEO',
+                ],
+            },
+            {
+                title: 'Vice President and People Officer, Management and Strategy Chief',
+                duration: 'Aug 2022 – Feb 2023',
+                bullets: [
+                    "Structured the company's management workflow, streamlining key processes such as hiring, offboarding, contract drafting, meeting organization, and contact management.",
+                    "Developed a mobile application focused on solar energy management, supporting the company's growth in the renewable energy sector.",
+                    "Created the company's promotional website using React, enhancing its online presence and brand visibility.",
+                    "Defined core organizational practices, including regular meetings, as well as establishing the company's vision, values, and mission.",
+                ],
+                tech: [
+                    'JavaScript',
+                    'Git',
+                    'React.js',
+                    'Python',
+                    'Django',
+                    'Django REST Framework',
+                ],
+            },
+        ],
     },
 ];
+
+export const EDUCATION: IEducation = {
+    school: 'Universidade Federal do Sul e Sudeste do Pará (Unifesspa)',
+    degree: 'B.Eng. (Bacharelado) in Computer Engineering',
+    duration: 'Feb 2020 – Dec 2025',
+};
+
+export const CERTIFICATIONS: ICertification = {
+    provider: 'UFPA',
+    course: 'Technologies for Full Stack Development',
+    modules: [
+        {
+            name: 'Module 4 Backend Development with Node and Loopback',
+            date: 'Sep 2024',
+            skills: [
+                'Node.js',
+                'Express.js',
+                'REST API',
+                'PostgreSQL',
+                'SQL',
+                'Docker',
+            ],
+        },
+        {
+            name: 'Module 3 Frontend Development with React',
+            date: 'Aug 2024',
+            skills: ['React', 'TypeScript', 'Redux'],
+        },
+        {
+            name: 'Module 2 Database Technologies',
+            date: 'Jul 2024',
+            skills: ['SQL', 'PostgreSQL', 'MySQL', 'MongoDB'],
+        },
+        {
+            name: 'Module 1 Introduction to Docker',
+            date: 'Jun 2024',
+        },
+    ],
+};
