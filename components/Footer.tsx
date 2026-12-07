@@ -25,10 +25,28 @@ const Footer = async () => {
                 <p className="text-lg">Have a project in mind?</p>
                 <a
                     href={`mailto:${GENERAL_INFO.email}`}
-                    className="text-3xl sm:text-4xl font-anton inline-block mt-5 mb-10 hover:underline"
+                    className="text-3xl sm:text-4xl font-anton inline-block mt-5 mb-4 hover:underline"
                 >
                     {GENERAL_INFO.email}
                 </a>
+                <div className="mb-10 flex items-center justify-center gap-6 text-muted-foreground">
+                    <a
+                        href={GENERAL_INFO.linkedin}
+                        target="_blank"
+                        rel="noreferrer noopener"
+                        className="hover:text-white hover:underline"
+                    >
+                        LinkedIn
+                    </a>
+                    <a
+                        href={GENERAL_INFO.github}
+                        target="_blank"
+                        rel="noreferrer noopener"
+                        className="hover:text-white hover:underline"
+                    >
+                        GitHub
+                    </a>
+                </div>
 
                 <div className="">
                     {/* Note: If you are not Tajmirul, use this copyright message instead */}

@@ -19,6 +19,12 @@ const ProjectList = () => {
     const [selectedProject, setSelectedProject] = useState<string | null>(
         PROJECTS[0].slug,
     );
+    const previewSlugRef = useRef(PROJECTS[0].slug);
+
+    const hasPreview = (slug: string | null) =>
+        Boolean(
+            PROJECTS.find((project) => project.slug === slug)?.thumbnail,
+        );
 
     // update imageRef.current href based on the cursor hover position
     // also update image position
@@ -61,7 +67,7 @@ const ProjectList = () => {
                 gsap.to(imageContainer.current, {
                     y: offsetTop - imageRect.height / 2,
                     duration: 1,
-                    opacity: 1,
+                    opacity: hasPreview(previewSlugRef.current) ? 1 : 0,
                 });
             }) as any;
 
@@ -100,7 +106,11 @@ const ProjectList = () => {
             return;
         }
 
+        previewSlugRef.current = slug;
         setSelectedProject(slug);
+        if (imageContainer.current && !hasPreview(slug)) {
+            gsap.to(imageContainer.current, { opacity: 0, duration: 0.3 });
+        }
     };
 
     return (
@@ -114,9 +124,11 @@ const ProjectList = () => {
                             className="max-md:hidden absolute right-0 top-0 z-[1] pointer-events-none w-[200px] xl:w-[350px] aspect-[3/4] overflow-hidden opacity-0"
                             ref={imageContainer}
                         >
-                            {PROJECTS.map((project) => (
+                            {PROJECTS.filter(
+                                (project) => project.thumbnail,
+                            ).map((project) => (
                                 <Image
-                                    src={project.thumbnail}
+                                    src={project.thumbnail as string}
                                     alt="Project"
                                     width="400"
                                     height="500"

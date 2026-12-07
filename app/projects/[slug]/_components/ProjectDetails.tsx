@@ -135,10 +135,12 @@ const ProjectDetails = ({ project }: Props) => {
                         <div className="max-w-[635px] space-y-7 pb-20 mx-auto">
                             <div className="fade-in-later">
                                 <p className="text-muted-foreground font-anton mb-3">
-                                    Year
+                                    Date
                                 </p>
 
-                                <div className="text-lg">{project.year}</div>
+                                <div className="text-lg">
+                                    {project.displayDate ?? project.year}
+                                </div>
                             </div>
                             <div className="fade-in-later">
                                 <p className="text-muted-foreground font-anton mb-3">
@@ -158,6 +160,18 @@ const ProjectDetails = ({ project }: Props) => {
                                     {parse(project.description)}
                                 </div>
                             </div>
+                            {project.contributors &&
+                                project.contributors.length > 0 && (
+                                    <div className="fade-in-later">
+                                        <p className="text-muted-foreground font-anton mb-3">
+                                            Contributors
+                                        </p>
+
+                                        <div className="text-lg">
+                                            {project.contributors.join(', ')}
+                                        </div>
+                                    </div>
+                                )}
                             {project.role && (
                                 <div className="fade-in-later">
                                     <p className="text-muted-foreground font-anton mb-3">
@@ -175,6 +189,7 @@ const ProjectDetails = ({ project }: Props) => {
                     </div>
                 </div>
 
+                {project.images.length > 0 && (
                 <div
                     className="fade-in-later relative flex flex-col gap-2 max-w-[800px] mx-auto"
                     id="images"
@@ -200,6 +215,7 @@ const ProjectDetails = ({ project }: Props) => {
                         </div>
                     ))}
                 </div>
+                )}
             </div>
         </section>
     );
