@@ -1,10 +1,17 @@
 'use client';
+import { GENERAL_INFO } from '@/lib/data';
 import { useGSAP } from '@gsap/react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/all';
 import React from 'react';
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
+
+const HIGHLIGHTS = [
+    'Migrated a platform’s entire infrastructure from Heroku to AWS at Sintatica, cutting monthly cloud costs by 46%.',
+    'Built backend, web, and mobile features for Stelar Pay’s payment checkout platform, with CI/CD on GitHub Actions and Azure environments provisioned with Bicep.',
+    'Migrated at least 3 telecom backend modules from Perl to Python at CSG, working alongside 4 international teams.',
+];
 
 const AboutMe = () => {
     const container = React.useRef<HTMLDivElement>(null);
@@ -15,8 +22,8 @@ const AboutMe = () => {
                 scrollTrigger: {
                     id: 'about-me-in',
                     trigger: container.current,
-                    start: 'top 70%',
-                    end: 'bottom bottom',
+                    start: 'top 80%',
+                    end: 'top 40%',
                     scrub: 0.5,
                 },
             });
@@ -54,37 +61,75 @@ const AboutMe = () => {
     return (
         <section className="pb-section" id="about-me">
             <div className="container" ref={container}>
-                <h2 className="text-4xl md:text-6xl font-thin mb-20 slide-up-and-fade">
-                    I believe in a user centered design approach, ensuring that
-                    every project I work on is tailored to meet the specific
-                    needs of its users.
+                <h2 className="text-4xl md:text-6xl font-thin mb-20 slide-up-and-fade text-center">
+                    Software Engineer with 4+ years of experience building and
+                    modernizing web, mobile, and backend systems.
                 </h2>
 
-                <p className="pb-3 border-b text-muted-foreground slide-up-and-fade">
-                    This is me.
-                </p>
+                <p className="pb-3 border-b text-muted-foreground slide-up-and-fade"></p>
 
                 <div className="grid md:grid-cols-12 mt-9">
-                    <div className="md:col-span-5">
-                        <p className="text-5xl slide-up-and-fade">
-                            Hi, I&apos;m Tajmirul.
+                    <div className="md:col-span-4">
+                        <p className="text-4xl md:text-5xl slide-up-and-fade">
+                            Hi, I&apos;m Pedro.
                         </p>
                     </div>
-                    <div className="md:col-span-7">
-                        <div className="text-lg text-muted-foreground max-w-[450px]">
+                    <div className="md:col-span-8">
+                        <div className="space-y-5 text-lg leading-relaxed text-muted-foreground">
                             <p className="slide-up-and-fade">
-                                I&apos;m a frontend web developer dedicated to
-                                turning ideas into creative solutions. I
-                                specialize in creating seamless and intuitive
-                                user experiences.
+                                I specialize in Python/Django backends and
+                                payment platforms, from online checkout to
+                                in-store payment terminals, and I&apos;ve also
+                                worked on enterprise software for the telecom
+                                industry.
                             </p>
-                            <p className="mt-3 slide-up-and-fade">
-                                My approach focuses on creating scalable,
-                                high-performing solutions tailored to both user
-                                needs and business objectives. By prioritizing
-                                performance, accessibility, and responsiveness,
-                                I strive to deliver experiences that not only
-                                engage users but also drive tangible results.
+                            <p className="slide-up-and-fade">
+                                <span className="text-foreground">
+                                    Stack — Core:
+                                </span>{' '}
+                                Python, Django, React, TypeScript, PostgreSQL,
+                                AWS.{' '}
+                                <span className="text-foreground">Also:</span>{' '}
+                                .NET (C#), Next.js, Angular, React Native,
+                                Node.js, Oracle Database, Azure (Bicep), GitHub
+                                Actions, Docker, Vitest, Playwright.
+                            </p>
+                            <div className="slide-up-and-fade">
+                                <p className="text-foreground">Highlights</p>
+                                <ul className="mt-3 list-disc space-y-3 pl-5">
+                                    {HIGHLIGHTS.map((item) => (
+                                        <li key={item}>{item}</li>
+                                    ))}
+                                </ul>
+                            </div>
+                            <p className="slide-up-and-fade">
+                                Based in Marabá, Brazil (UTC-3), available for
+                                remote roles with daily overlap with US and
+                                European teams. Open to Software Engineer
+                                positions, backend or full stack.
+                            </p>
+                            <p className="slide-up-and-fade">
+                                Languages: English (advanced), Spanish
+                                (intermediate), Portuguese (native).
+                            </p>
+                            <p className="slide-up-and-fade">
+                                Reach me at{' '}
+                                <a
+                                    href={`mailto:${GENERAL_INFO.email}`}
+                                    className="text-foreground hover:text-primary"
+                                >
+                                    {GENERAL_INFO.email}
+                                </a>
+                                , or on GitHub at{' '}
+                                <a
+                                    href={GENERAL_INFO.github}
+                                    target="_blank"
+                                    rel="noreferrer noopener"
+                                    className="text-foreground hover:text-primary"
+                                >
+                                    github.com/PedroDanesvara
+                                </a>
+                                .
                             </p>
                         </div>
                     </div>

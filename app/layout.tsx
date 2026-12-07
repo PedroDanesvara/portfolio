@@ -29,8 +29,9 @@ const robotoFlex = Roboto_Flex({
 });
 
 export const metadata: Metadata = {
-    title: 'Portfolio - Tajmirul Islam',
-    description: 'Personal portfolio of Tajmirul Islam',
+    title: 'Pedro Santos — Software Engineer | Python, React, AWS, TypeScript & Django | Payment Platforms',
+    description:
+        'Software Engineer in Marabá, Brazil (UTC-3), available for remote roles. Python, Django, React, TypeScript, and AWS, with experience on payment platforms and telecom enterprise software.',
 };
 
 export default function RootLayout({
@@ -61,14 +62,6 @@ export default function RootLayout({
                         duration: 1.4,
                     }}
                 >
-                    <a
-                        href="https://forms.gle/koQRNCbiJ99iTEXP9"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="block bg-black text-center z-[1] text-sm py-2 hover:text-primary transition-all"
-                    >
-                        Take a 2-min survey for developers!
-                    </a>
                     <Navbar />
                     <main>{children}</main>
                     <Footer />

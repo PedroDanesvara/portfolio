@@ -18,13 +18,58 @@ export type Variant =
 export interface IProject {
     title: string;
     year: number;
+    displayDate?: string;
     description: string;
     role: string;
     techStack: string[];
-    thumbnail: string;
-    longThumbnail: string;
+    thumbnail?: string;
+    longThumbnail?: string;
     images: string[];
     slug: string;
     liveUrl?: string;
     sourceCode?: string;
+    contributors?: string[];
+}
+
+export interface ISkill {
+    name: string;
+    icon?: string;
+}
+
+export interface IExperienceRole {
+    title: string;
+    duration: string;
+    summary?: string;
+    bullets: string[];
+    tech: string[];
+    link?: {
+        label: string;
+        url: string;
+    };
+}
+
+export interface IExperience {
+    company: string;
+    employmentType?: string;
+    location: string;
+    workMode: string;
+    roles: IExperienceRole[];
+}
+
+export interface IEducation {
+    school: string;
+    degree: string;
+    duration: string;
+}
+
+export interface ICertificationModule {
+    name: string;
+    date: string;
+    skills?: string[];
+}
+
+export interface ICertification {
+    provider: string;
+    course: string;
+    modules: ICertificationModule[];
 }
