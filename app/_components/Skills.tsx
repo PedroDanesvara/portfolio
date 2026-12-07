@@ -1,11 +1,40 @@
 'use client';
 import SectionTitle from '@/components/SectionTitle';
 import { MY_STACK } from '@/lib/data';
+import { ISkill } from '@/types';
 import { useGSAP } from '@gsap/react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/all';
+import {
+    Blocks,
+    Boxes,
+    Braces,
+    CreditCard,
+    Database,
+    FlaskConical,
+    TestTube2,
+    Workflow,
+    type LucideIcon,
+} from 'lucide-react';
 import Image from 'next/image';
 import React, { useRef } from 'react';
+
+const SKILL_GLYPHS: Record<NonNullable<ISkill['glyph']>, LucideIcon> = {
+    braces: Braces,
+    boxes: Boxes,
+    database: Database,
+    blocks: Blocks,
+    workflow: Workflow,
+    'test-tube': TestTube2,
+    flask: FlaskConical,
+    'credit-card': CreditCard,
+};
+
+const SkillGlyph = ({ glyph }: { glyph?: ISkill['glyph'] }) => {
+    if (!glyph) return null;
+    const Icon = SKILL_GLYPHS[glyph];
+    return <Icon size={32} strokeWidth={1.75} aria-hidden />;
+};
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
@@ -77,24 +106,25 @@ const Skills = () => {
                                         className="slide-up flex gap-3.5 items-center leading-none"
                                         key={item.name}
                                     >
-                                        {item.icon ? (
-                                            <>
+                                        <span className="inline-flex h-10 min-w-10 shrink-0 items-center justify-center text-foreground">
+                                            {item.icon ? (
                                                 <Image
                                                     src={item.icon}
                                                     alt=""
-                                                    width="40"
-                                                    height="40"
-                                                    className="max-h-10"
+                                                    width={80}
+                                                    height={40}
+                                                    unoptimized={item.icon.endsWith(
+                                                        '.svg',
+                                                    )}
+                                                    className="h-10 w-auto max-w-[4.75rem] object-contain"
                                                 />
-                                                <span className="text-2xl">
-                                                    {item.name}
-                                                </span>
-                                            </>
-                                        ) : (
-                                            <span className="rounded-full border border-border px-4 py-2 text-lg">
-                                                {item.name}
-                                            </span>
-                                        )}
+                                            ) : (
+                                                <SkillGlyph glyph={item.glyph} />
+                                            )}
+                                        </span>
+                                        <span className="text-2xl">
+                                            {item.name}
+                                        </span>
                                     </div>
                                 ))}
                             </div>

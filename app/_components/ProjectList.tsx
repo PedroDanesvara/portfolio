@@ -129,7 +129,10 @@ const ProjectList = () => {
                             ).map((project) => (
                                 <Image
                                     src={project.thumbnail as string}
-                                    alt="Project"
+                                    alt={
+                                        project.thumbnailAlt ??
+                                        `${project.title} project preview`
+                                    }
                                     width="400"
                                     height="500"
                                     className={cn(
