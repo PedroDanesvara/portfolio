@@ -60,7 +60,7 @@ const Skills = () => {
     return (
         <section id="my-stack" ref={containerRef}>
             <div className="container">
-                <SectionTitle title="Minha Stack" />
+                <SectionTitle title="My Stack" />
 
                 <div className="space-y-20">
                     {Object.entries(MY_STACK).map(([key, value]) => (

@@ -42,15 +42,17 @@ const Banner = () => {
             >
                 <div className="max-md:grow max-md:flex flex-col justify-center items-start max-w-[544px]">
                     <h1 className="banner-title slide-up-and-fade leading-[.95] text-6xl sm:text-[80px] font-anton">
-                        <span className="text-primary">FULL STACK</span>
-                        <br /> <span className="ml-4">DEVELOPER</span>
+                        <span className="text-primary">SOFTWARE</span>
+                        <br /> <span className="ml-4">ENGINEER</span>
                     </h1>
                     <p className="banner-description slide-up-and-fade mt-6 text-lg text-muted-foreground">
-                        Olá! Meu nome é{' '}
+                        Hi! I&apos;m{' '}
                         <span className="font-medium text-foreground">
                             Pedro Santos
                         </span>
-                        . Sou um desenvolvedor Full Stack com 4+ anos de experiência em criar soluções de alta performance, escaláveis e responsivas.
+                        . I&apos;m a Software Engineer with 4+ years of
+                        experience building high-performance, scalable, and
+                        responsive solutions.
                     </p>
                     <Button
                         as="link"
@@ -60,7 +62,7 @@ const Banner = () => {
                         variant="primary"
                         className="mt-9 banner-button slide-up-and-fade"
                     >
-                        Contrate-me
+                        Hire Me
                     </Button>
                 </div>
 
@@ -70,7 +72,7 @@ const Banner = () => {
                             4+
                         </h5>
                         <p className="text-muted-foreground">
-                            Anos de Experiência
+                            Years of Experience
                         </p>
                     </div>
                     <div className="slide-up-and-fade">
@@ -78,14 +80,14 @@ const Banner = () => {
                             20+
                         </h5>
                         <p className="text-muted-foreground">
-                            Projetos Completos
+                            Completed Projects
                         </p>
                     </div>
                     <div className="slide-up-and-fade">
                         <h5 className="text-3xl sm:text-4xl font-anton text-primary mb-1.5">
                             5K+
                         </h5>
-                        <p className="text-muted-foreground">Horas Trabalhadas</p>
+                        <p className="text-muted-foreground">Hours Worked</p>
                     </div>
                 </div>
             </div>

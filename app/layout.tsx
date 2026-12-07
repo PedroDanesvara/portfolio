@@ -30,7 +30,7 @@ const robotoFlex = Roboto_Flex({
 
 export const metadata: Metadata = {
     title: 'Portfolio - Pedro Santos',
-    description: 'Portfolio pessoal de Pedro Santos',
+    description: 'Personal portfolio of Pedro Santos',
 };
 
 export default function RootLayout({

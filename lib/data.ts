@@ -3,8 +3,8 @@ import { IProject } from '@/types';
 export const GENERAL_INFO = {
     email: 'danesvara2002@gmail.com',
 
-    emailSubject: "Vamos colaborar em um projeto",
-    emailBody: 'Olá Pedro, estou entrando em contato com você porque...',
+    emailSubject: "Let's collaborate on a project",
+    emailBody: 'Hi Pedro, I am reaching out to you because...',
 
     upworkProfile: 'https://www.linkedin.com/in/pedro-henrique-d-m-santos/',
 };
@@ -109,7 +109,7 @@ export const MY_STACK = {
             icon: '/logo/prisma.png',
         },
     ],
-    Testes: [
+    testing: [
         {
             name: 'Jest',
             icon: '/logo/jest.png',
@@ -127,7 +127,7 @@ export const MY_STACK = {
             icon: '/logo/pytest.png',
         },
     ],
-    Ferramentas: [
+    tools: [
         {
             name: 'Git',
             icon: '/logo/git.png',
@@ -179,17 +179,17 @@ export const PROJECTS: IProject[] = [
         ],
         liveUrl: 'https://app.stelarpaycheckout.com/',
         year: 2025,
-        description: `Stelar Pay é uma plataforma de geração de checkout transparente com integração com Pix, Boleto e Cartão de Crédito.`,
-        role: `Atuei como Tech Lead, liderando a construção de uma plataforma de geração de checkout transparente e coordenando um equipe de desenvolvimento. <br><br>
-        Minhas responsabilidades incluíram:<br>
+        description: `Stelar Pay is a transparent checkout platform with Pix, boleto, and credit card integrations.`,
+        role: `I worked as a Software Engineer, leading the build of a transparent checkout platform and coordinating a development team. <br><br>
+        My responsibilities included:<br>
 
         <ul>
-            <li>Arquitetura e Stack Tecnológica: Desenhei a arquitetura do sistema e defini a stack de tecnologias, utilizando Django para o backend, React com Next.js para o frontend e React Native para o aplicativo mobile.</li>
-            <li>Desenvolvimento Full Stack: Participei ativamente do desenvolvimento nas frentes de frontend, backend e mobile, garantindo a integração e performance das aplicações.</li>
-            <li>Integração Contínua e Deploy (CI/CD): Implementei pipelines de CI/CD com testes automatizados utilizando UnitTest para testes unitários e Cypress para testes end-to-end (E2E), além de configurar deploys automáticos para ambientes de staging e produção.</li>
-            <li>Revisão de Código com IA: Estabeleci processos de code review assistidos por ferramentas de Inteligência Artificial, elevando a qualidade e consistência do código.</li>
-            <li>DevOps e Infraestrutura: Gerenciei servidores e recursos na plataforma Heroku, otimizando a infraestrutura em nuvem para ambientes de staging e produção.</li>
-            <li>Controle de Versão: Utilizei o GitHub para versionamento de código, facilitando a colaboração e o controle de mudanças.</li>
+            <li>Architecture and technology stack: I designed the system architecture and defined the technology stack, using Django for the backend, React with Next.js for the frontend, and React Native for the mobile app.</li>
+            <li>Full-stack development: I contributed across frontend, backend, and mobile, keeping the applications integrated and performant.</li>
+            <li>Continuous integration and deployment (CI/CD): I implemented CI/CD pipelines with automated tests, using UnitTest for unit tests and Cypress for end-to-end (E2E) tests, and configured automatic deploys to staging and production.</li>
+            <li>AI-assisted code review: I set up code review processes assisted by artificial intelligence tools, raising the quality and consistency of the code.</li>
+            <li>DevOps and infrastructure: I managed servers and resources on Heroku, optimizing the cloud infrastructure for staging and production.</li>
+            <li>Version control: I used GitHub for source control, making collaboration and change tracking easier.</li>
         </ul>
         
         `,
@@ -356,28 +356,33 @@ export const PROJECTS: IProject[] = [
 
 export const MY_EXPERIENCE = [
     {
-        title: 'Tech Lead',
+        title: 'Software Engineer',
+        company: 'CSG',
+        duration: 'Sep 2025 - Nov 2026',
+    },
+    {
+        title: 'Software Engineer',
         company: 'Stelar Pay',
         duration: 'Jan 2025 - Present',
     },
     {
-        title: 'Desenvolvedor Full Stack',
+        title: 'Software Engineer',
         company: 'MULTTI - Tecnologia e Integrações',
-        duration: 'Set 2024 - Present',
+        duration: 'Sep 2024 - Present',
     },
     {
-        title: 'Desenvolvedor Full Stack',
+        title: 'Software Engineer',
         company: 'Sintática AI',
         duration: 'Jul 2023 - Mar 2025',
     },
     {
-        title: 'Diretor Presidente',
+        title: 'Software Engineer',
         company: 'Bits Jr',
-        duration: 'Fev 2023 - Fev 2024',
+        duration: 'Feb 2023 - Feb 2024',
     },
     {
-        title: 'Vice-presidente e Diretor de Gente Gestão e Estratégia',
+        title: 'Software Engineer',
         company: 'Bits Jr',
-        duration: 'Ago 2022 - Fev 2023',
+        duration: 'Aug 2022 - Feb 2023',
     },
 ];
