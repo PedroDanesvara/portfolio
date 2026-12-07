@@ -15,6 +15,13 @@ export type Variant =
     | 'link'
     | 'no-color';
 
+export interface IProjectImage {
+    src: string;
+    alt: string;
+    width: number;
+    height: number;
+}
+
 export interface IProject {
     title: string;
     year: number;
@@ -23,8 +30,9 @@ export interface IProject {
     role: string;
     techStack: string[];
     thumbnail?: string;
+    thumbnailAlt?: string;
     longThumbnail?: string;
-    images: string[];
+    images: IProjectImage[];
     slug: string;
     liveUrl?: string;
     sourceCode?: string;
@@ -34,6 +42,15 @@ export interface IProject {
 export interface ISkill {
     name: string;
     icon?: string;
+    glyph?:
+        | 'braces'
+        | 'boxes'
+        | 'database'
+        | 'blocks'
+        | 'workflow'
+        | 'test-tube'
+        | 'flask'
+        | 'credit-card';
 }
 
 export interface IExperienceRole {
